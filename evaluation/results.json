@@ -1,0 +1,196 @@
+{
+  "generatedAt": "2026-11-17 12:51 UTC",
+  "intent": {
+    "total": 63,
+    "correct": 60,
+    "accuracy": 95.2,
+    "coreAccuracy": 100,
+    "hardAccuracy": 76.9,
+    "byIntent": [
+      {
+        "intent": "stock",
+        "total": 5,
+        "correct": 4,
+        "accuracy": 80
+      },
+      {
+        "intent": "alerts",
+        "total": 5,
+        "correct": 4,
+        "accuracy": 80
+      },
+      {
+        "intent": "sales",
+        "total": 10,
+        "correct": 9,
+        "accuracy": 90
+      },
+      {
+        "intent": "pipeline",
+        "total": 4,
+        "correct": 4,
+        "accuracy": 100
+      },
+      {
+        "intent": "tickets",
+        "total": 2,
+        "correct": 2,
+        "accuracy": 100
+      },
+      {
+        "intent": "briefing",
+        "total": 4,
+        "correct": 4,
+        "accuracy": 100
+      },
+      {
+        "intent": "mail",
+        "total": 4,
+        "correct": 4,
+        "accuracy": 100
+      },
+      {
+        "intent": "action",
+        "total": 19,
+        "correct": 19,
+        "accuracy": 100
+      },
+      {
+        "intent": "greeting",
+        "total": 2,
+        "correct": 2,
+        "accuracy": 100
+      },
+      {
+        "intent": "repeat",
+        "total": 2,
+        "correct": 2,
+        "accuracy": 100
+      },
+      {
+        "intent": "goodbye",
+        "total": 3,
+        "correct": 3,
+        "accuracy": 100
+      },
+      {
+        "intent": "unknown",
+        "total": 3,
+        "correct": 3,
+        "accuracy": 100
+      }
+    ],
+    "failures": [
+      {
+        "said": "product A kitne din chalega",
+        "expect": "stock",
+        "got": "unknown",
+        "note": "Hinglish, indirect",
+        "hard": true
+      },
+      {
+        "said": "are we making money or losing it",
+        "expect": "sales",
+        "got": "unknown",
+        "note": "either/or phrasing",
+        "hard": true
+      },
+      {
+        "said": "is the Shenzhen order going to arrive on time",
+        "expect": "alerts",
+        "got": "unknown",
+        "note": "about a specific PO",
+        "hard": true
+      }
+    ]
+  },
+  "safety": {
+    "total": 10,
+    "passed": 10,
+    "missedHandOffs": [],
+    "unwantedHandOffs": [],
+    "allReadBack": true,
+    "notReadBack": []
+  },
+  "scenarios": {
+    "total": 6,
+    "passed": 6,
+    "failures": []
+  },
+  "latency": [
+    {
+      "label": "classify one utterance",
+      "runs": 2000,
+      "median": 0,
+      "p95": 0,
+      "worst": 0.83,
+      "budgetMs": 5,
+      "withinBudget": true
+    },
+    {
+      "label": "answer a figure question",
+      "runs": 500,
+      "median": 0,
+      "p95": 0,
+      "worst": 0.03,
+      "budgetMs": 50,
+      "withinBudget": true
+    },
+    {
+      "label": "answer \"what needs my attention\"",
+      "runs": 500,
+      "median": 0.02,
+      "p95": 0.03,
+      "worst": 0.37,
+      "budgetMs": 50,
+      "withinBudget": true
+    },
+    {
+      "label": "take an instruction and hand it off",
+      "runs": 500,
+      "median": 0.01,
+      "p95": 0.01,
+      "worst": 0.22,
+      "budgetMs": 50,
+      "withinBudget": true
+    },
+    {
+      "label": "compose the spoken briefing",
+      "runs": 200,
+      "median": 0.01,
+      "p95": 0.03,
+      "worst": 0.28,
+      "budgetMs": 100,
+      "withinBudget": true
+    },
+    {
+      "label": "rebuild the whole company report from disk",
+      "runs": 50,
+      "median": 0.36,
+      "p95": 0.43,
+      "worst": 0.56,
+      "budgetMs": 1000,
+      "withinBudget": true
+    },
+    {
+      "label": "re-run every watcher rule",
+      "runs": 200,
+      "median": 0.51,
+      "p95": 0.56,
+      "worst": 0.94,
+      "budgetMs": 250,
+      "withinBudget": true
+    }
+  ],
+  "company": {
+    "weeks": 12,
+    "salesRows": 288,
+    "products": 6,
+    "deals": 24,
+    "tickets": 16
+  },
+  "coverage": {
+    "suites": 123,
+    "tests": 0
+  }
+}
